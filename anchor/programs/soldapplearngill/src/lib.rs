@@ -2,7 +2,7 @@
 
 use anchor_lang::prelude::*;
 
-declare_id!("Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe");
+declare_id!("8MVBxSB9KsQhCYL1NSdxP3ogTuw2jFtWsH8YGRDCqkEt");
 
 #[program]
 pub mod soldapplearngill {

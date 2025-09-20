@@ -6,13 +6,13 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-soldapplearngill = "Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe"
+soldapplearngill = "8MVBxSB9KsQhCYL1NSdxP3ogTuw2jFtWsH8YGRDCqkEt"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]

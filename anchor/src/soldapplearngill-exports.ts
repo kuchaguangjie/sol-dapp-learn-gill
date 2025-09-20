@@ -16,7 +16,7 @@ export function getSoldapplearngillProgramId(cluster: SolanaClusterId) {
     case 'solana:devnet':
     case 'solana:testnet':
       // This is the program ID for the Soldapplearngill program on devnet and testnet.
-      return address('Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe')
+      return address('8MVBxSB9KsQhCYL1NSdxP3ogTuw2jFtWsH8YGRDCqkEt')
     case 'solana:mainnet':
     default:
       return SOLDAPPLEARNGILL_PROGRAM_ADDRESS
